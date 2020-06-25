@@ -5,8 +5,10 @@ In this era of Digital world , marketing has also become Digital Marketing , so 
 **Why a company needs a Sales CRM ?**
 **1. Automation**
 If we talk about CRM then its function varies from department to department . Marketing team can use this tool to analyse the responses of Customers towads a campaign , A sales department can use this tool streamline and pipeline management.
+
 **2. Proper Visibility of sales team and its performance**
 For a manager it is very necessary to keep a check on his downline and executives , their workflows , leads etc. Sales CRM provides the facility to have a proper command on the team and transparency in the work.
+
 **3. Facilitates in sending personalised outreach**
 Every sales executive know that the more personalised their outreach is, the more chances to recieve the feedback but sending personal outreach is a time consuming process. One of the benefits of CRM is the executives don't have to spend time in curating emails. They can organise the information of cantacts in small lists and send the curated emails in masses.
 
